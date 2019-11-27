@@ -1,0 +1,1 @@
+Manipulation avec le Baxter et QR code
