@@ -1,5 +1,5 @@
 Manipulation avec le Baxter et QR code
-https://github.com/cpe-majeure-robotique/S9-Project-19-20/blob/master/images/baxter_qrcode.png
+![baxter](https://github.com/cpe-majeure-robotique/S9-Project-19-20/blob/master/images/baxter_qrcode.png)
 
 
 ## Bibliographie et Références
