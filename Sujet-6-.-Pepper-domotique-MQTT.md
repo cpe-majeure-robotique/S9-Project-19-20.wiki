@@ -1,3 +1,3 @@
 Pepper domotique MQTT
 
-![Pepper](https://github.com/cpe-majeure-robotique/S9-Project-19-20/images/pepper_domotic.png)
+![Pepper](https://raw.githubusercontent.com/cpe-majeure-robotique/S9-Project-19-20/master/images/pepper_domotic.png)
