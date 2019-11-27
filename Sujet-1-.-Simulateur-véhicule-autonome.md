@@ -2,7 +2,7 @@
 
 ![sim](https://github.com/cpe-majeure-robotique/S9-Project-19-20/blob/master/images/car_sim.JPG?raw=true)
 
-Démarrer avec ce [tuto](http://rmgi.blog./pygame-2d-car-tutorial.html) 
+Démarrez avec ce [tuto](http://rmgi.blog./pygame-2d-car-tutorial.html) 
 
 - Créez une classe World pouvant spawner les objets suivant sur un damier (idéalement à partir de la segmentation d'une image) :
 	- Road
