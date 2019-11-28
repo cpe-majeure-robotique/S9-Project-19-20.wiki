@@ -1,6 +1,6 @@
 # Créer un environnement de simulation d'un véhicule autonome avec pygame 
 
-![sim](https://github.com/cpe-majeure-robotique/S9-Project-19-20/blob/master/images/car_sim.JPG?raw=true)
+![sim](https://github.com/cpe-majeure-robotique/S9-Project-19-20/blob/master/images/car_sim2.png?raw=true)
 
 Démarrez avec ce [tuto](http://rmgi.blog./pygame-2d-car-tutorial.html) 
 
