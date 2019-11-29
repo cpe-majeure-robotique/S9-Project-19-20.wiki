@@ -9,9 +9,9 @@ Ce service devra prendre la forme:
 * Un service Naoqi sur le pepper
 
 ## Technologies
-*Naoqi, Python, Webservices, Flask
-*Yolo/Darknet
-*Mise en place d'un Dataset et Apprentissage
+* Naoqi, Python, Webservices, Flask
+* Yolo/Darknet
+* Mise en place d'un Dataset et Apprentissage
 
 ## Déroulement
 1. Mise en place d'un réseau de reconnaissance d'objets  sur Yolo/darknet
