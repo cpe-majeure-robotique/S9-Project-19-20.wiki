@@ -3,8 +3,8 @@ Pepper oral navigation + minimum social
 ![pepper corridor](https://raw.githubusercontent.com/cpe-majeure-robotique/S9-Project-19-20/master/images/pepper_corridor.png)
 
 ## Objectifs
-L'objectif est de mettre en place une logique de controller vocale permettant de faire naviguer facilement un pepper et idéallement un ensemble de peppers dans les couloirs de l'école. Il s'agit typiquement de gérer la phase de transit pour les amener en salle TP par exemple (qui pour l'intant se fait pepper éteint en les poussant à la main)
-Il faudrat en particulier permettre au robot de traverser complétement un couloir de l'école en autonomie.
+L'objectif est de mettre en place une logique de contrôleur vocale permettant de faire naviguer facilement un pepper et idéalement un ensemble de peppers dans les couloirs de l'école. Il s'agit typiquement de gérer la phase de transit pour les amener en salle TP par exemple (qui pour l'instant se fait pepper éteint en les poussant à la main)
+Il faudra en particulier permettre au robot de traverser complétement un couloir de l'école en autonomie.
 
 ## Technologies
 * Python, Naoqi 
