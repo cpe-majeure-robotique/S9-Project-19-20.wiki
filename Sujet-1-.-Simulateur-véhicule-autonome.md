@@ -4,8 +4,9 @@
 
 Démarrez avec ce [tuto](http://rmgi.blog./pygame-2d-car-tutorial.html) 
 
-Révisez les [bonnes pratiques](https://python.sdv.univ-paris-diderot.fr/15_bonnes_pratiques/) de pratiques de développement python
+Révisez les [bonnes pratiques](https://python.sdv.univ-paris-diderot.fr/15_bonnes_pratiques/)  (PEP 8) de développement python
 
+Créez votre projet avec l'architecture suivante : 
 - Créez une classe World pouvant spawner les objets suivant sur un damier (idéalement à partir de la segmentation d'une image) :
 	- Road
 	- SideWalk (optionnel)
