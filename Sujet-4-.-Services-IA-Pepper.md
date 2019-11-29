@@ -14,7 +14,7 @@ Ce service devra prendre la forme:
 *Mise en place d'un Dataset et Apprentissage
 
 ## Déroulement
-1. Mise en place d'un réseau de reconnaissance d'objet  sur Yolo/darknet
+1. Mise en place d'un réseau de reconnaissance d'objets  sur Yolo/darknet
 1. Accès à ce réseau sous forme de webservices
 1. Accès à ce réseau sous forme de service Naoqi
 1.* de version locale Tinyyolo/Naoqi
