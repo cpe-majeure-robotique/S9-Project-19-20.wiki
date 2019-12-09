@@ -2,6 +2,21 @@
 
 ![sim](https://github.com/cpe-majeure-robotique/S9-Project-19-20/blob/master/images/car_sim2.png?raw=true)
 
+
+
+
+## Objectifs
+
+Créer un simulateur de véhicule sous pygame
+
+## Technologies
+* Python, pygame
+* Simulation
+* Robotique mobile
+* Option: CAN-bus
+
+## Déroulement
+
 Démarrez avec ce [tuto](http://rmgi.blog./pygame-2d-car-tutorial.html) 
 
 Révisez les [bonnes pratiques](https://python.sdv.univ-paris-diderot.fr/15_bonnes_pratiques/)  (PEP 8) de développement python
@@ -26,4 +41,12 @@ Créez votre projet avec l'architecture suivante :
 
 - Créez un cas simpliste de simulation d'un véhicule "Vehicule" autonome dans un univers "World". Le déplacement du véhicule ne se limitera pas à la résolution du damier. 
 
-==> Contraintes Ubuntu 14.04 (PC de l'école). Compatibilité Python 3.5. 
+## Informations complémentaires
+### Contraintes
+* Compatibilité Ubuntu 14.04 (PC de l'école)
+* Compatibilité Python 3.5
+* Conformité PEP8
+### Usage recommandé
+* Usage des outils d'intégration continue de GitLab
+
+## Bibliographie
