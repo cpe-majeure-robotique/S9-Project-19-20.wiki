@@ -5,3 +5,10 @@ Pour notre robot [PALbator](https://robocup-lyontech.github.io/opl/), développe
 Dans un second temps, utilisez MoveIt pour saisir l'objet.
 
 <img src="https://robocup-lyontech.github.io/assets/images/opl/OPLPlateformev3t.png" width="100" ALIGN="center" > 
+
+## Deroulement
+
+
+## Informations complémentaires
+
+## Bibliographie et Références
