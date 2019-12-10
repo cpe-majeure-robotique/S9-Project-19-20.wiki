@@ -14,11 +14,13 @@ Il faudra en particulier permettre au robot de traverser complétement un couloi
 
 ## Déroulement
 1. Prise en main des capacités faibles de navigations du pepper en autonome
+1. Mise en place d'une telecommande pepper pour test
 1. Tests des capacités des capteurs 
 1. Test de différentes stratégies de planner
-1. Mise en place d'un interaction télécommande
+1. Mise en place d'un interaction télécommande vocale ou equivalent
 1. Mise en place d'une interaction sociale à minima 
 
+Une installation ROS/local (qui a fait l'objet d'un test par J. Saraydaryan) pourrait être étudié à un moment donné sans que cela soit la solution privilégiée
 
 
 ## Informations complémentaires
