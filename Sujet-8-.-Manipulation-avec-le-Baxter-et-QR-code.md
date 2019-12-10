@@ -26,5 +26,6 @@ Les Qr Codes pourront aussi éventuellement servir sur les objets eux mêmes.
 ## Informations complémentaires
 
 ## Bibliographie et Références
+* http://api.rethinkrobotics.com/
 * http://wiki.ros.org/visp_auto_tracker
 * http://patilnabhi.github.io/baxter_two/
