@@ -12,4 +12,5 @@ Dans un second temps, utilisez MoveIt pour saisir l'objet.
 ## Informations complémentaires
 
 ## Bibliographie et Références
-https://www.actuia.com/contribution/jeancharlesrisch/segmentation-et-detection-dobjets-en-temps-reel-avec-tensorflow/ 
+*https://www.actuia.com/contribution/jeancharlesrisch/segmentation-et-detection-dobjets-en-temps-reel-avec-tensorflow/ 
+*https://github.com/NVlabs/Deep_Object_Pose
