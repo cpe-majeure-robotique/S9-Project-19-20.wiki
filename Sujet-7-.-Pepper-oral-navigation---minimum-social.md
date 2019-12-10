@@ -20,7 +20,7 @@ Il faudra en particulier permettre au robot de traverser complétement un couloi
 1. Mise en place d'un interaction télécommande vocale ou equivalent
 1. Mise en place d'une interaction sociale à minima 
 
-Une installation ROS/local (qui a fait l'objet d'un test par J. Saraydaryan) pourrait être étudié à un moment donné sans que cela soit la solution privilégiée
+Une installation ROS/local (qui a fait l'objet d'un test par J. Saraydaryan) pourrait être étudié à un moment donné sans que cela soit la solution privilégiée. En effet l'idée à privilégier est de traverser un long couloir sans avoir besoin de faire une cartographie prealable.
 
 
 ## Informations complémentaires
