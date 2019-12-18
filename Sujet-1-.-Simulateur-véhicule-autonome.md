@@ -2,7 +2,7 @@
 
 ![sim](https://github.com/cpe-majeure-robotique/S9-Project-19-20/blob/master/images/car_sim2.png?raw=true)
 
-
+**nouveau : ** [Template de code](https://gitlab.com/m0rph03nix/autonomous_vehicule_simulator)
 
 
 ## Objectifs
