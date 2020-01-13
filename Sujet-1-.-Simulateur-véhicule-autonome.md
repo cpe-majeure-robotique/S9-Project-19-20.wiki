@@ -37,10 +37,10 @@ Créez votre projet avec l'architecture suivante :
 		- Une classe ImageSegmentation : remonte une information de haut niveau de l'environnement (dans un champ de vision limité, l'angle de vue de chaque obstable spawné dans World)
 		- Une classe Ranger : Remonte la distance en mètres aux obstacles sur chaque face du véhicule
 	- Une classe Design permettant de charger différents design de véhicule
-	- Une classe CanBus (optionnel) : Encapsuler l'API du véhicule dans des trames CAN J1939 + trames spécifiques
-                - can-utils
-                - [python-can](https://github.com/hardbyte/python-can/)
-                - [J1939](https://github.com/benkfra/j1939)
+	- Une classe CanBus (optionnel) : Encapsuler l'API du véhicule dans des trames CAN J1939 + trames spécifiques  
+                - can-utils  
+                - [python-can](https://github.com/hardbyte/python-can/)  
+                - [J1939](https://github.com/benkfra/j1939)  
 
 - Créez un cas simpliste de simulation d'un véhicule "Vehicule" autonome dans un univers "World". Le déplacement du véhicule ne se limitera pas à la résolution du damier. 
 
