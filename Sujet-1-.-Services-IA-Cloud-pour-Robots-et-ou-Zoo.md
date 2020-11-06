@@ -6,16 +6,26 @@ Développer un service de reconnaissance d'objets ou d’interprétations associ
 
 
 ## Résultats attendus
-### Obligatoire :
-- Un réseau de neurone dont vous avez fait l'apprentissage avec votre propre dataset (ou dataset existant augmenté )
+### Socle commun obligatoire :
+- Un réseau de neurone dont vous avez fait l'apprentissage avec votre propre dataset (ou dataset existant augmenté par vous )
 - Un serveur web (Flask) pour bénéficier du service sur une page web et depuis des Endpoints
 - Une API python pour accéder aux endpoints du service
 - Un exemple d'implémentation de l'API dans un noeud ROS
 - Un exemple d'implémentation de l'API dans une App Naoqi
-- Un fichier IPYNB (fichier Jupiter Notebook pour google Colab par ex) pour déployer la partie Serveur
-- Une version IPYNB (fichier Jupiter Notebook pour google Colab par ex) pour déployer la partie Client (Exemple d'accès au service)
-### Optionnel :
+- Une version IPYNB (fichier Jupiter Notebook pour google Colab par ex) pour déployer la partie Serveur
+- Une version IPYNB (fichier Jupiter Notebook pour google Colab par ex) pour déployer la partie Client (Exemples d'accès au service)
+
+### Une option obligatoire au choix : 
+- Service permettant de dénombrer une espèce animale et de donner des indications sur son comportement (immobile, agité, en groupe, isolés, ou autre critères à définir en fonction de l'espèce)
+- Service permettant renseigner la composition de son frigo (Lait, Beurre, ...)
+- Proposition libre à valider par le prof
+
+### Optionnel mais recommandé :
 - Un Dockerfile (et docker-compose en option) pour lancer votre serveur sur n'importe quelle machine 
+- Intégration continue sur GitLab permettant que valider le fonctionnement des codes
+
+## Zone de liberté : 
+- Type de dataset à définir dans le groupe avec le prof
 
 
 ## Technologies
